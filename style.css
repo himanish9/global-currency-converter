@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+    background: linear-gradient(135deg, #5f4b8b, #3a2c5f);
+    color: white;
+}
+
+/* 🔥 BIGGER & CLEAN CARD */
+.card {
+    background: #2c2547;
+    padding: 50px 40px;       /* more spacing */
+    border-radius: 25px;
+    width: 480px;             /* 🔥 increased size */
+    text-align: center;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+
+/* TEXT */
+.subtitle {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+/* 🔥 BIGGER INPUT */
+input {
+    width: 100%;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 14px;
+    border: none;
+    font-size: 17px;
+}
+
+/* ROW */
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* SELECT BOX */
+.select-box {
+    display: flex;
+    align-items: center;
+    background: #3a3360;
+    padding: 14px;
+    border-radius: 14px;
+    width: 45%;
+}
+
+/* FLAG BIGGER */
+.select-box img {
+    width: 34px;
+    margin-right: 10px;
+}
+
+/* DROPDOWN */
+select {
+    border: none;
+    background: transparent;
+    color: white;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* FIX DROPDOWN TEXT */
+option {
+    color: black;
+    background: white;
+}
+
+/* ARROW */
+.arrow {
+    font-size: 22px;
+}
+
+/* 🔥 BIGGER BUTTON */
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(90deg, #5f6dff, #4bc0c8);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* RESULT */
+h3 {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 15px;
+    font-size: 13px;
+}

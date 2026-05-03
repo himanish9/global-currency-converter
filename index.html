@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CurrencyX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <h2>CurrencyX</h2>
+    <p class="subtitle">Real-time exchange rates</p>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <div class="row">
+
+        <div class="select-box">
+            <img id="fromFlag">
+            <select id="fromCurrency"></select>
+        </div>
+
+        <span class="arrow">→</span>
+
+        <div class="select-box">
+            <img id="toFlag">
+            <select id="toCurrency"></select>
+        </div>
+
+    </div>
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result">Converted Amount</h3>
+
+</div>
+
+<p class="footer">Made by SUNKARA HIMANISH</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
